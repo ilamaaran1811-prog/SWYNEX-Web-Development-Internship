@@ -1,0 +1,5 @@
+PASS T01 Normal input: 24 records parsed; 24 valid; 0 rejected.
+PASS T02 Empty input: 0 records parsed; 0 valid; empty-state condition confirmed.
+PASS T03 Constraint violation: negative duration rejected with a clear validation reason.
+
+Summary: 3/3 validation cases passed.

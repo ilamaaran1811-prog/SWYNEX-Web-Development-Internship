@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the synthetic service listings in the ServiceSpace practice project.">
+  <title>Services | ServiceSpace</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/services.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="ServiceSpace home"><span class="brand-mark" aria-hidden="true">S</span><span>service<span class="brand-accent">space</span></span></a>
+    <nav class="primary-nav" aria-label="Main navigation"><a class="nav-link" href="index.html">Home</a><a class="nav-link active" href="services.html" aria-current="page">Services</a></nav>
+  </div></header>
+  <main id="main" class="container page-main">
+    <div class="page-heading"><div><p class="eyebrow">THE SERVICE DIRECTORY</p><h1>Explore services<span class="heading-period">.</span></h1><p class="page-lede">Browse the sample listings and compare the details that matter.</p></div><div class="heading-badge"><span class="badge-dot"></span> Practice dataset</div></div>
+    <section class="catalog-panel" aria-label="Service catalogue">
+      <div class="catalog-toolbar">
+        <div class="search-wrap"><label class="field-label" for="service-search">Search services</label><div class="input-shell"><span aria-hidden="true">⌕</span><input id="service-search" type="search" placeholder="Search by name or service ID" autocomplete="off"></div></div>
+        <div class="filter-wrap"><label class="field-label" for="group-filter">Service group</label><select id="group-filter"><option value="all">All groups</option></select></div>
+        <div class="filter-wrap"><label class="field-label" for="sort-order">Sort by</label><select id="sort-order"><option value="default">Original order</option><option value="price-asc">Price: low to high</option><option value="duration-asc">Duration: shortest first</option></select></div>
+      </div>
+      <div class="results-bar"><p id="result-count" aria-live="polite">Loading services…</p><button class="reset-button" id="reset-filters" type="button">Reset filters</button></div>
+      <div class="service-grid" id="service-grid" aria-live="polite" aria-busy="true"></div>
+      <div class="notice-box" id="catalog-message" role="status" hidden></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span><span>service<span class="brand-accent">space</span></span></a><p>Demo project · Synthetic practice data · Not a real booking service</p></div></footer>
+</body>
+</html>

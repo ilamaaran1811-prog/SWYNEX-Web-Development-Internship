@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 records parsed; all supplied rows pass validation","24 records parsed; 24 valid; 0 rejected",PASS,"validation/validation-log.txt - T01"
+T02,Missing or empty input,"No service records; UI can show its empty state","0 records parsed; 0 valid; 0 rejected",PASS,"validation/validation-log.txt - T02"
+T03,Constraint violation,"A record with negative duration is rejected","1 record rejected; reason: duration_min must be a positive number",PASS,"validation/validation-log.txt - T03"

@@ -1,0 +1,10 @@
+{
+  "name": "swynex-build-responsive-pages",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/run-validation.mjs",
+    "start": "python -m http.server 8000"
+  }
+}
